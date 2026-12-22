@@ -1,0 +1,39 @@
+name: Incident report
+description: Report a playback, desktop or resource problem.
+title: "[Incident] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please redact local paths, usernames and unrelated windows. A codec and resolution are usually enough to identify the input.
+  - type: textarea
+    id: environment
+    attributes:
+      label: System and build
+      description: Include the commit or version, Windows build, primary display resolution, scaling and GPU.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Video
+      placeholder: H.264 MP4, 3840 × 2160, 30 fps, low-memory copy enabled
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include launch options, pause settings and the tray status when the problem occurs.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed behavior
+      description: If reporting a delay, distinguish a missing image from a visible frame that has yet to move.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Measurements or errors
+      description: Include the measurement method and duration, or paste the exact error. Remove personal information first.

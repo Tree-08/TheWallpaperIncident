@@ -1,0 +1,43 @@
+# Cargo.lock is tracked for reproducible application builds.
+/target/
+**/*.rs.bk
+*.pdb
+
+# Local distributions, runtime data and benchmark output
+/portable/
+/dist/
+/bench-*.csv
+/cache/
+*.exe
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.dmp
+*.log
+*.tmp
+*.partial
+
+# Local tool environments and editors
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.vs/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.cargo/credentials*
+*.pem
+*.key
+*.pfx
+*.p12
+*.token

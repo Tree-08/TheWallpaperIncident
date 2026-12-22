@@ -1,0 +1,36 @@
+name: Windows build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install stable Rust with rustfmt and Clippy
+        run: rustup toolchain install stable --profile minimal --component rustfmt,clippy --no-self-update
+      - name: Check formatting
+        run: cargo +stable fmt --check
+      - name: Lint
+        run: cargo +stable clippy --release --all-targets --locked -- -D warnings
+      - name: Run unit tests
+        run: cargo +stable test --release --locked
+      - name: Build incident.exe
+        run: cargo +stable build --release --locked
+      - name: Verify Windows product metadata
+        shell: pwsh
+        run: |
+          $info = (Get-Item -LiteralPath 'target/release/incident.exe').VersionInfo
+          if ($info.ProductName -ne 'The Wallpaper Incident' -or $info.OriginalFilename -ne 'incident.exe' -or $info.CompanyName -cne 'Tree-08') {
+            throw 'Windows resources are missing or have the wrong product identity.'
+          }

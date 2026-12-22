@@ -1,0 +1,35 @@
+name: Portable policy tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - src/policy.rs
+      - .github/workflows/policy.yml
+  pull_request:
+    paths:
+      - src/policy.rs
+      - .github/workflows/policy.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  policy:
+    name: Pause and crop rules (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test the platform-independent module
+        shell: bash
+        run: |
+          rustc --edition=2024 --test src/policy.rs -o "$RUNNER_TEMP/incident-policy-tests"
+          "$RUNNER_TEMP/incident-policy-tests"

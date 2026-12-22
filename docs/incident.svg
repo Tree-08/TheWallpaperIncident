@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Case 001. Motion detected.</title>
+  <desc id="desc">A red sun sets over a monochrome, pixelated landscape. A desktop pointer has slipped into the scene.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 32V0H32" stroke="#2c2c2f" fill="none"/>
+    </pattern>
+    <pattern id="scan" width="16" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0H16" stroke="#151518" opacity=".33" stroke-width="2"/>
+    </pattern>
+    <path id="pine" d="M0 0v-14h-12l8-11h-5l7-11h-4l7-16 7 16H4l7 11H6l8 11H2V0Z"/>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 0) scale(.75)"/>
+      <use href="#pine" transform="translate(15 4) scale(1.35)"/>
+      <use href="#pine" transform="translate(30 2) scale(.9)"/>
+      <use href="#pine" transform="translate(47 10) scale(1.6)"/>
+      <use href="#pine" transform="translate(63 7) scale(.75)"/>
+    </g>
+    <path id="cross" d="M-5 0H5M0 -5V5" stroke-width="2" stroke="currentColor"/>
+  </defs>
+  <rect width="1200" height="260" fill="#101012"/>
+  <rect x="446" width="754" height="260" fill="url(#grid)"/>
+  <g color="#8a8987">
+    <use href="#cross" x="524" y="82"/><use href="#cross" x="697" y="43"/>
+    <use href="#cross" x="1048" y="67"/><use href="#cross" x="1154" y="24"/>
+  </g>
+  <g fill="#e8e3db">
+    <rect x="581" y="40" width="3" height="3"/><rect x="773" y="82" width="3" height="3"/>
+    <rect x="994" y="28" width="3" height="3"/><rect x="1112" y="93" width="3" height="3"/>
+    <rect x="640" y="65" width="2" height="2"/><rect x="716" y="99" width="2" height="2"/>
+  </g>
+  <circle cx="877" cy="113" r="86" fill="#ff4236"/>
+  <circle cx="877" cy="113" r="86" fill="url(#scan)"/>
+  <path fill="#101012" d="M778 102h211v3H778zM782 119h208v5H782zM784 138h212v8H784z"/>
+  <path fill="#ff4236" d="M944 98h34v4h-34zM777 115h31v4h-31zM951 130h26v4h-26z"/>
+  <path fill="#545052" d="M446 169l108-52 45 14 66-41 76 60 72-30 71 40 73-48 48 26 54-50 96 50 45-14v75H446Z"/>
+  <path fill="#e7e2da" d="M621 117l44-27 55 43-48-26-3 8-15-9zm395 11 43-40 52 27-41-11-1 7-14-6z"/>
+  <path fill="#26262b" d="M446 124l103 22 52-16 105 34 62-15 109 38 94-57 58 22 73-31 98 13v67H446Z"/>
+  <path fill="#101012" d="M446 113l120 29 52 27 81 2 49 14 118 9 104-18 40-9 190-57v150H446Z"/>
+  <path fill="#29282a" d="M600 189h521l-50 71H713z"/>
+  <path fill="#aca8a3" opacity=".55" d="M656 196h94v2h-94zM776 204h42v2h-42zM931 196h154v2H931zM996 227h82v2h-82zM752 236h56v2h-56zM907 246h41v2h-41z"/>
+  <path fill="#ff4236" d="M812 191h121v4H812zM838 198h55v3h-55zM853 205h67v3h-67zM828 213h56v3h-56zM864 221h45v3h-45zM834 233h55v2h-55zM860 245h22v2h-22z"/>
+  <g fill="#101012">
+    <use href="#grove" transform="translate(503 173) scale(1.35)"/>
+    <use href="#grove" transform="translate(594 191) scale(.9)"/>
+    <use href="#grove" transform="translate(1084 184) scale(1.2)"/>
+    <use href="#grove" transform="translate(1160 175) scale(1.9)"/>
+    <path d="M446 170h192l158 90H446Zm532 90 123-80 99-26v106z"/>
+  </g>
+  <path d="M986 138v61l15-14 13 26 12-6-12-26h21Z" stroke="#101012" stroke-width="5" fill="#f7f4ec"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-weight="bold">
+    <rect x="45" y="34" width="12" height="12" fill="#ff4236"/>
+    <text x="70" y="46" fill="#ff5449" font-size="17" letter-spacing="2">CASE 001 / OPEN</text>
+    <g fill="#f4f0e7" font-size="69" letter-spacing="-2">
+      <text x="41" y="123">MOTION</text>
+      <text x="41" y="188">DETECTED</text>
+    </g>
+    <path d="M350 181h33v7h-33z" fill="#ff4236"/>
+    <text x="46" y="227" fill="#b7b3b0" font-size="16" letter-spacing="2">PRIMARY DISPLAY</text>
+  </g>
+  <path d="M462 23h-16v16m0 182v16h16M1158 23h16v16m0 182v16h-16" fill="none" stroke="#e9e5df" stroke-width="2"/>
+</svg>
